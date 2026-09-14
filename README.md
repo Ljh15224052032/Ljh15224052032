@@ -2,7 +2,7 @@
 
 这里主要存放个人项目、实用工具与学习实验。
 
-除本主页仓库外，目前共有 8 个仓库：4 个公开仓库、4 个私有仓库。  
+除本主页仓库外，目前共有 9 个仓库：5 个公开仓库、4 个私有仓库。  
 私人仓库主要用于实际项目开发，仅作数量说明，不公开具体内容。
 
 ## Repository Categories
@@ -15,6 +15,9 @@
 ## Public Repositories
 
 ### Tool
+
+- [ai-model-router](https://github.com/Ljh15224052032/ai-model-router)  
+  OpenAI 兼容的 AI 模型路由调度层：统一入口按规则自动分发模型，含上下文分层控制、方案路由 2.0、编排模式与可视化控制台。
 
 - [obsidian-random-note](https://github.com/Ljh15224052032/obsidian-random-note)  
   Obsidian 随机笔记插件。
