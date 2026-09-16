@@ -14,13 +14,15 @@
 
 ## Public Repositories
 
+### Product
+
+- [ai-model-router](https://github.com/Ljh15224052032/ai-model-router)  
+  OpenAI 兼容的 AI 模型路由调度层：统一入口按规则自动分发模型，含上下文分层控制、方案路由 2.0、编排模式与可视化控制台。
+
 ### Tool
 
 - [tools](https://github.com/Ljh15224052032/tools)  
   个人工具集：开箱即用的轻量小工具，单文件、无构建、Apple 系极简风格。含 RGB→CMYK 校色（color-tool）等。
-
-- [ai-model-router](https://github.com/Ljh15224052032/ai-model-router)  
-  OpenAI 兼容的 AI 模型路由调度层：统一入口按规则自动分发模型，含上下文分层控制、方案路由 2.0、编排模式与可视化控制台。
 
 - [obsidian-random-note](https://github.com/Ljh15224052032/obsidian-random-note)  
   Obsidian 随机笔记插件。
